@@ -104,3 +104,15 @@ Caption / end card (CapCut): شعار أقلام + "احجز الحصة المج
 - **Exam prep** (`/exam-prep`) — "الاختبارات بعد ٣ أسابيع؟"
 - **Packages** (`/tutoring-packages`) — trial class at 30 AED
 - **Start today** (`/start-today`) — "ابنك يبدأ أول حصة اليوم"
+
+---
+
+## 6. Rendered video (code-animated, no AI video credits needed)
+
+`aqlam-free-class.mp4` — 1080×1920, 35 s, Latifa voiceover, Arabic headlines + word-by-word subtitles.
+
+Built from `build/scene.html` (canvas animation) and rendered by `build/render.js`:
+- `node build/render.js preview 3 12 25` → stills in `build/preview/`
+- `node build/render.js video` → re-renders the MP4 (needs Playwright + ffmpeg)
+
+Scene times, headlines and subtitle phrases are at the top of `scene.html` (`T`, `head(...)`, `PH`).
